@@ -1,0 +1,1 @@
+# POS-offline-with-just-exe-file
